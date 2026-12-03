@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Juanitos Auto Cool | Aire acondicionado automotriz en Peñuelas</title>
+<meta name="description" content="Juanitos Auto Cool: diagnóstico y reparación de aire acondicionado automotriz en Peñuelas, Puerto Rico. Llama al (787) 217-5809.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0a1626; --green:#0b2340; --green2:#123462; --leaf:#0ea5e9; --sun:#ffb020; --sun2:#ffc94d;
+  --paper:#ffffff; --mist:#eaf6fd; --line:#d3e3ef; --muted:#4a5d72;
+  --r:14px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Barlow,system-ui,sans-serif;color:var(--ink);background:var(--paper);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img,svg{display:block}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+h1,h2,h3,.cond{font-family:"Barlow Condensed",Barlow,sans-serif;letter-spacing:.005em;line-height:1.02}
+.preview{background:#f3f1ea;color:#5b5a52;font-size:12.5px;text-align:center;padding:7px 12px;border-bottom:1px solid #e3e0d5}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px;border-radius:6px}
+
+/* header */
+header{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.94);backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--line)}
+.hbar{display:flex;align-items:center;gap:18px;height:72px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;margin-right:auto}
+.mark{width:44px;height:44px;border-radius:12px;background:var(--green);display:grid;place-items:center;flex:none}
+.bname{font-family:"Barlow Condensed";font-weight:800;font-size:25px;color:var(--green);line-height:1}
+.bsub{font-size:12px;color:var(--muted);font-weight:600;letter-spacing:.02em}
+nav.links{display:flex;gap:22px;font-weight:600;font-size:15px}
+nav.links a{text-decoration:none;color:var(--ink);opacity:.8}
+nav.links a:hover{opacity:1;color:var(--green2)}
+.lang{display:flex;border:1.5px solid var(--line);border-radius:999px;overflow:hidden;font-weight:700;font-size:13px}
+.lang button{border:0;background:none;padding:7px 11px;cursor:pointer;color:var(--muted);font:inherit}
+.lang button[aria-pressed=true]{background:var(--green);color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-weight:700;text-decoration:none;border-radius:12px;padding:15px 22px;font-size:17px;border:0;cursor:pointer;transition:transform .15s ease, box-shadow .15s ease}
+.btn:hover{transform:translateY(-1px)}
+.btn-sun{background:var(--sun);color:#1f1300;box-shadow:0 6px 0 #c47f05}
+.btn-sun:hover{box-shadow:0 7px 0 #c47f05}
+.btn-ghost{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.55)}
+.btn-ghost:hover{border-color:#fff}
+.hcall{padding:11px 16px;font-size:15px;box-shadow:0 4px 0 #c47f05}
+
+/* hero */
+.hero{position:relative;background:var(--green);color:#fff;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0;background:
+  radial-gradient(900px 500px at 85% -10%, rgba(14,165,233,.5), transparent 60%),
+  radial-gradient(700px 420px at -10% 110%, rgba(125,211,252,.18), transparent 60%);}
+.hgrid{position:relative;display:grid;grid-template-columns:1.12fr .88fr;gap:56px;align-items:center;padding:72px 0 88px}
+.pill{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);padding:7px 14px;border-radius:999px;font-weight:600;font-size:14px}
+.dot{width:8px;height:8px;border-radius:50%;background:#7dd3fc;box-shadow:0 0 0 4px rgba(125,211,252,.25)}
+.hero h1{font-size:clamp(46px,6.4vw,84px);font-weight:800;margin:20px 0 18px;text-wrap:balance}
+.hero h1 em{font-style:normal;color:var(--sun)}
+.lead{font-size:20px;max-width:34ch;color:#d6e6f5}
+.ctas{display:flex;flex-wrap:wrap;gap:14px;margin:30px 0 26px}
+.rating{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.score{font-family:"Barlow Condensed";font-weight:800;font-size:44px;line-height:1}
+.stars{display:flex;gap:3px}
+.rmeta{font-size:15px;color:#c9dcef;line-height:1.3}
+.rmeta b{color:#fff}
+
+/* hero card (form) */
+.card{background:#fff;color:var(--ink);border-radius:20px;padding:30px;box-shadow:0 30px 60px -20px rgba(0,0,0,.45), 0 0 0 1px rgba(255,255,255,.08)}
+.card h2{font-size:32px;font-weight:800;color:var(--green)}
+.card p.s{color:var(--muted);font-size:15px;margin:6px 0 18px}
+label{display:block;font-weight:700;font-size:14px;margin:12px 0 6px}
+input,select,textarea{width:100%;font:inherit;font-size:16px;padding:13px 14px;border:1.5px solid var(--line);border-radius:10px;background:#fbfdfc;color:var(--ink)}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--leaf);box-shadow:0 0 0 4px rgba(14,165,233,.18)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.card .btn{width:100%;margin-top:18px;background:var(--green);color:#fff;box-shadow:0 5px 0 #051326}
+.fine{font-size:12.5px;color:var(--muted);margin-top:12px;text-align:center}
+
+/* pest strip */
+.strip{background:var(--sun);color:#1f1300}
+.strip .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:22px 0;flex-wrap:wrap}
+.strip .big{font-family:"Barlow Condensed";font-weight:800;font-size:clamp(28px,3.4vw,40px);text-decoration:none}
+.strip .q{font-weight:700;font-size:18px}
+
+section{padding:96px 0}
+.eyebrow{color:var(--leaf);font-weight:700;font-size:15px;margin-bottom:10px}
+h2.t{font-size:clamp(38px,4.4vw,58px);font-weight:800;color:var(--green);max-width:18ch}
+.intro{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:end;margin-bottom:46px}
+.intro p{color:var(--muted);font-size:18px;max-width:46ch}
+
+/* pests grid */
+.pests{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.pest{border:1.5px solid var(--line);border-radius:var(--r);padding:26px;background:#fff;transition:border-color .2s, transform .2s, box-shadow .2s}
+.pest:hover{border-color:var(--leaf);transform:translateY(-3px);box-shadow:0 18px 30px -18px rgba(11,35,64,.35)}
+.pi{width:54px;height:54px;border-radius:14px;background:var(--mist);display:grid;place-items:center;margin-bottom:16px}
+.pest h3{font-size:28px;font-weight:700;color:var(--green)}
+.pest p{color:var(--muted);font-size:16px;margin-top:6px}
+.note{font-size:13px;color:var(--muted);margin-top:18px}
+
+/* why / split */
+.split{background:var(--mist)}
+.sgrid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.bigcard{background:var(--green);color:#fff;border-radius:24px;padding:44px;position:relative;overflow:hidden}
+.bigcard:after{content:"";position:absolute;right:-60px;bottom:-60px;width:240px;height:240px;border-radius:50%;background:rgba(14,165,233,.22)}
+.bignum{font-family:"Barlow Condensed";font-weight:800;font-size:120px;line-height:.9;color:var(--sun)}
+.bigcard .cap{font-size:20px;margin-top:10px;color:#d6e6f5;max-width:22ch}
+.bigcard .row{display:flex;gap:30px;margin-top:34px;position:relative;z-index:1}
+.bigcard .row div{font-size:15px;color:#c9dcef}
+.bigcard .row b{display:block;font-family:"Barlow Condensed";font-size:34px;color:#fff;line-height:1}
+.checks{list-style:none;display:grid;gap:18px;margin-top:26px}
+.checks li{display:grid;grid-template-columns:30px 1fr;gap:14px;font-size:18px}
+.checks b{display:block;color:var(--green)}
+.checks span{color:var(--muted);font-size:16px}
+.ck{width:30px;height:30px;border-radius:50%;background:var(--leaf);display:grid;place-items:center}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;counter-reset:s}
+.step{border-top:4px solid var(--green);padding-top:22px}
+.step .n{font-family:"Barlow Condensed";font-weight:800;font-size:22px;color:var(--leaf)}
+.step h3{font-size:30px;color:var(--green);margin:4px 0 8px}
+.step p{color:var(--muted)}
+
+/* visit */
+.visit{display:grid;grid-template-columns:1fr 1.1fr;gap:0;border-radius:24px;overflow:hidden;border:1.5px solid var(--line)}
+.vinfo{padding:44px;background:#fff}
+.vinfo h3{font-size:22px;color:var(--green);margin:22px 0 6px}
+.vinfo h3:first-of-type{margin-top:16px}
+.hours{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:7px 0;border-bottom:1px dashed var(--line)}
+.hours td:last-child{text-align:right;font-weight:600}
+.hours tr.today td{color:var(--leaf);font-weight:700}
+.map{min-height:420px;background:var(--mist)}
+.map iframe{width:100%;height:100%;min-height:420px;border:0}
+
+/* final cta */
+.final{background:var(--green);color:#fff;text-align:center;position:relative;overflow:hidden}
+.final h2{font-size:clamp(40px,5vw,68px);font-weight:800;max-width:16ch;margin:0 auto 14px}
+.final p{color:#c9dcef;font-size:19px}
+.final .ctas{justify-content:center}
+.phone-xl{font-family:"Barlow Condensed";font-weight:800;font-size:clamp(48px,7vw,96px);color:var(--sun);text-decoration:none;display:inline-block;margin-top:8px}
+
+footer{background:#06111f;color:#93a9c2;font-size:14px;padding:34px 0 110px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.callbar{position:fixed;left:12px;right:12px;bottom:12px;z-index:50;display:none;gap:10px}
+.callbar a{flex:1}
+
+/* reveal */
+@media (prefers-reduced-motion:no-preference){
+  .rv{opacity:0;transform:translateY(18px);transition:opacity .7s ease, transform .7s ease}
+  .rv.in{opacity:1;transform:none}
+  .bug{animation:crawl 9s linear infinite}
+  @keyframes crawl{0%{transform:translate(0,0) rotate(0)}25%{transform:translate(14px,-6px) rotate(8deg)}50%{transform:translate(4px,8px) rotate(-6deg)}75%{transform:translate(-10px,2px) rotate(4deg)}100%{transform:translate(0,0) rotate(0)}}
+}
+
+@media (max-width:920px){
+  nav.links{display:none}
+  .hgrid,.sgrid,.intro,.visit{grid-template-columns:1fr}
+  .hgrid{padding:48px 0 60px;gap:36px}
+  .pests,.steps{grid-template-columns:1fr 1fr}
+  section{padding:68px 0}
+  .callbar{display:flex}
+  .hcall{display:none}
+}
+@media (max-width:560px){
+  .pests,.steps{grid-template-columns:1fr}
+  .row2{grid-template-columns:1fr}
+  .bname{font-size:21px}.bsub{display:none}
+  .bignum{font-size:92px}
+  .vinfo,.bigcard{padding:30px}
+}
+</style>
+</head>
+<body>
+<div class="preview" data-es="Vista previa preparada para Juanitos Auto Cool por Main Street Sites. No es la página oficial ni está afiliada con el negocio." data-en="Preview prepared for Juanitos Auto Cool by Main Street Sites. Not the official website; not affiliated with the business.">Vista previa preparada para Juanitos Auto Cool por Main Street Sites. No es la página oficial ni está afiliada con el negocio.</div>
+
+<header>
+  <div class="wrap hbar">
+    <a class="brand" href="#top" aria-label="Juanitos Auto Cool">
+      <span class="mark" aria-hidden="true">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#7dd3fc" stroke-width="2.2" stroke-linecap="round"><path d="M12 2v20M3.3 7l17.4 10M3.3 17L20.7 7"/><path d="M9.5 3.5L12 6l2.5-2.5M9.5 20.5L12 18l2.5 2.5M3 10.2l3.4.9-.9 3.4M21 13.8l-3.4-.9.9-3.4M5.5 9.5l.9 3.4-3.4.9M18.5 14.5l-.9-3.4 3.4-.9" stroke-width="1.6"/></svg>
+      </span>
+      <span><span class="bname">Juanitos Auto Cool</span><br><span class="bsub" data-es="Peñuelas, Puerto Rico" data-en="Peñuelas, Puerto Rico">Peñuelas, Puerto Rico</span></span>
+    </a>
+    <nav class="links" aria-label="Principal">
+      <a href="#servicios" data-es="Servicios" data-en="Services">Servicios</a>
+      <a href="#como" data-es="Cómo funciona" data-en="How it works">Cómo funciona</a>
+      <a href="#visita" data-es="Horario" data-en="Hours">Horario</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Idioma / Language">
+      <button type="button" data-lang="es" aria-pressed="true">ES</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+    <a class="btn btn-sun hcall" href="tel:+17872175809">(787) 217-5809</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" style="padding:0">
+  <div class="wrap hgrid">
+    <div>
+      <span class="pill"><span class="dot"></span><span data-es="Aire acondicionado automotriz" data-en="Automotive A/C specialists">Aire acondicionado automotriz</span></span>
+      <h1 data-es="El aire de tu carro, <em>frío</em> otra vez." data-en="Your car's A/C, <em>ice cold</em> again.">El aire de tu carro, <em>frío</em> otra vez.</h1>
+      <p class="lead" data-es="¿Tira aire caliente o enfría poco? Diagnóstico y reparación de A/C en Peñuelas. Llama y te orientamos." data-en="Blowing hot air or barely cooling? A/C diagnosis and repair in Peñuelas. Call and we'll point you in the right direction.">¿Tira aire caliente o enfría poco? Diagnóstico y reparación de A/C en Peñuelas. Llama y te orientamos.</p>
+      <div class="ctas">
+        <a class="btn btn-sun" href="tel:+17872175809">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 006.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 013 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z" fill="currentColor"/></svg>
+          <span data-es="Llamar (787) 217-5809" data-en="Call (787) 217-5809">Llamar (787) 217-5809</span>
+        </a>
+        <a class="btn btn-ghost" href="#cita" data-es="Pedir una cita" data-en="Book a visit">Pedir una cita</a>
+      </div>
+      <div class="rating">
+        <span class="score">4.9</span>
+        <span class="stars" aria-label="4.9 de 5 estrellas">
+          <svg width="22" height="22" viewBox="0 0 24 24"><path d="M12 2l3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.8 5.7 21.4l1.5-7.1L1.8 9.4 9 8.6z" fill="#ffb020"/></svg>
+          <svg width="22" height="22" viewBox="0 0 24 24"><path d="M12 2l3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.8 5.7 21.4l1.5-7.1L1.8 9.4 9 8.6z" fill="#ffb020"/></svg>
+          <svg width="22" height="22" viewBox="0 0 24 24"><path d="M12 2l3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.8 5.7 21.4l1.5-7.1L1.8 9.4 9 8.6z" fill="#ffb020"/></svg>
+          <svg width="22" height="22" viewBox="0 0 24 24"><path d="M12 2l3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.8 5.7 21.4l1.5-7.1L1.8 9.4 9 8.6z" fill="#ffb020"/></svg>
+          <svg width="22" height="22" viewBox="0 0 24 24"><defs><linearGradient id="p9"><stop offset="90%" stop-color="#ffb020"/><stop offset="90%" stop-color="rgba(255,255,255,.25)"/></linearGradient></defs><path d="M12 2l3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.8 5.7 21.4l1.5-7.1L1.8 9.4 9 8.6z" fill="url(#p9)"/></svg>
+        </span>
+        <span class="rmeta"><b data-es="124 reseñas en Google" data-en="124 Google reviews">124 reseñas en Google</b><br><span data-es="Calificación promedio en Google" data-en="Average rating on Google">Calificación promedio en Google</span></span>
+      </div>
+    </div>
+
+    <form class="card" id="cita" onsubmit="event.preventDefault();this.querySelector('.fine').textContent=document.documentElement.lang==='en'?'This is a preview. On the live site this request goes straight to Juanitos.':'Esto es una vista previa. En la página real, esta solicitud le llega directo a Juanitos.';">
+      <h2 data-es="Pide tu cita" data-en="Book a visit">Pide tu cita</h2>
+      <p class="s" data-es="Dinos qué carro tienes y qué le pasa al aire. Te llamamos." data-en="Tell us your car and what's wrong with the A/C. We'll call you.">Dinos qué carro tienes y qué le pasa al aire. Te llamamos.</p>
+      <div class="row2">
+        <div><label for="n" data-es="Nombre" data-en="Name">Nombre</label><input id="n" autocomplete="name" required></div>
+        <div><label for="t" data-es="Teléfono" data-en="Phone">Teléfono</label><input id="t" type="tel" autocomplete="tel" required></div>
+      </div>
+      <label for="c" data-es="Marca, modelo y año" data-en="Make, model and year">Marca, modelo y año</label>
+      <input id="c" placeholder="Ej. Toyota Corolla 2016">
+      <label for="p" data-es="¿Qué le pasa al aire?" data-en="What's wrong with the A/C?">¿Qué le pasa al aire?</label>
+      <select id="p">
+        <option data-es="Tira aire caliente" data-en="Blowing hot air">Tira aire caliente</option>
+        <option data-es="Enfría poco" data-en="Not cooling enough">Enfría poco</option>
+        <option data-es="Hace ruido" data-en="Making noise">Hace ruido</option>
+        <option data-es="Huele raro" data-en="Smells strange">Huele raro</option>
+        <option data-es="Otra cosa / no sé" data-en="Something else / not sure">Otra cosa / no sé</option>
+      </select>
+      <button class="btn" type="submit" data-es="Enviar solicitud" data-en="Send request">Enviar solicitud</button>
+      <p class="fine" data-es="O llama directo al (787) 217-5809" data-en="Or call (787) 217-5809 directly">O llama directo al (787) 217-5809</p>
+    </form>
+  </div>
+</section>
+
+<div class="strip">
+  <div class="wrap">
+    <span class="q" data-es="Con este calor, no es un lujo. Es necesidad." data-en="In this heat, it's not a luxury. It's a necessity.">Con este calor, no es un lujo. Es necesidad.</span>
+    <a class="big" href="tel:+17872175809">(787) 217-5809</a>
+  </div>
+</div>
+
+<section id="servicios">
+  <div class="wrap">
+    <div class="intro rv">
+      <div><div class="eyebrow" data-es="Lo que hacemos" data-en="What we do">Lo que hacemos</div>
+      <h2 class="t" data-es="Todo lo que tu A/C necesita." data-en="Everything your A/C needs.">Todo lo que tu A/C necesita.</h2></div>
+      <p data-es="En Puerto Rico el aire del carro trabaja todo el año. Cuando falla, lo primero es saber exactamente qué tiene, sin adivinar." data-en="In Puerto Rico a car's A/C works all year. When it fails, the first step is knowing exactly what's wrong, no guessing.">En Puerto Rico el aire del carro trabaja todo el año. Cuando falla, lo primero es saber exactamente qué tiene, sin adivinar.</p>
+    </div>
+    <div class="pests">
+      <article class="pest rv"><div class="pi"><svg width="30" height="30" viewBox="0 0 32 32" fill="none"><circle cx="14" cy="14" r="8" stroke="#0b2340" stroke-width="2.4"/><path d="M20 20l7 7" stroke="#0b2340" stroke-width="2.8" stroke-linecap="round"/><path d="M10.5 14h7M14 10.5v7" stroke="#0ea5e9" stroke-width="2.2" stroke-linecap="round"/></svg></div>
+        <h3 data-es="Diagnóstico" data-en="Diagnosis">Diagnóstico</h3><p data-es="Encontramos la causa real antes de cambiar piezas." data-en="We find the real cause before replacing parts.">Encontramos la causa real antes de cambiar piezas.</p></article>
+      <article class="pest rv"><div class="pi"><svg width="30" height="30" viewBox="0 0 32 32" fill="none"><rect x="10" y="4" width="12" height="22" rx="4" stroke="#0b2340" stroke-width="2.4"/><path d="M13 4V2h6v2" stroke="#0b2340" stroke-width="2.2"/><path d="M13 18h6M13 14h6" stroke="#0ea5e9" stroke-width="2.2" stroke-linecap="round"/><path d="M16 26v4" stroke="#0b2340" stroke-width="2.2"/></svg></div>
+        <h3 data-es="Recarga de gas" data-en="Refrigerant recharge">Recarga de gas</h3><p data-es="Revisión de presiones y recarga de refrigerante." data-en="Pressure check and refrigerant recharge.">Revisión de presiones y recarga de refrigerante.</p></article>
+      <article class="pest rv"><div class="pi"><svg width="30" height="30" viewBox="0 0 32 32" fill="none"><circle cx="16" cy="16" r="11" stroke="#0b2340" stroke-width="2.4"/><circle cx="16" cy="16" r="4" fill="#0ea5e9"/><path d="M16 5v4M16 23v4M5 16h4M23 16h4" stroke="#0b2340" stroke-width="2.2" stroke-linecap="round"/></svg></div>
+        <h3 data-es="Compresores" data-en="Compressors">Compresores</h3><p data-es="Reparación o reemplazo del corazón del sistema." data-en="Repair or replacement of the system's heart.">Reparación o reemplazo del corazón del sistema.</p></article>
+      <article class="pest rv"><div class="pi"><svg width="30" height="30" viewBox="0 0 32 32" fill="none"><path d="M16 4c5 7 8 11 8 15a8 8 0 01-16 0c0-4 3-8 8-15z" stroke="#0b2340" stroke-width="2.4"/><path d="M12 20a4 4 0 004 4" stroke="#0ea5e9" stroke-width="2.2" stroke-linecap="round"/></svg></div>
+        <h3 data-es="Fugas" data-en="Leaks">Fugas</h3><p data-es="Detección y reparación de fugas para que el frío dure." data-en="Leak detection and repair so the cold lasts.">Detección y reparación de fugas para que el frío dure.</p></article>
+      <article class="pest rv"><div class="pi"><svg width="30" height="30" viewBox="0 0 32 32" fill="none"><rect x="5" y="7" width="22" height="18" rx="3" stroke="#0b2340" stroke-width="2.4"/><path d="M9 12h14M9 16h14M9 20h14" stroke="#0ea5e9" stroke-width="2" stroke-linecap="round"/></svg></div>
+        <h3 data-es="Condensador y evaporador" data-en="Condenser & evaporator">Condensador y evaporador</h3><p data-es="Limpieza, reparación o cambio de las piezas que enfrían." data-en="Cleaning, repair or replacement of the cooling parts.">Limpieza, reparación o cambio de las piezas que enfrían.</p></article>
+      <article class="pest rv"><div class="pi"><svg width="30" height="30" viewBox="0 0 32 32" fill="none"><path d="M18 3L8 18h7l-2 11 11-16h-7l1-10z" fill="#0b2340"/></svg></div>
+        <h3 data-es="Parte eléctrica" data-en="Electrical">Parte eléctrica</h3><p data-es="Abanicos, relés y controles del sistema de aire." data-en="Fans, relays and A/C system controls.">Abanicos, relés y controles del sistema de aire.</p></article>
+    </div>
+    <p class="note" data-es="Lista de servicios de ejemplo para esta vista previa; la confirmamos con Juanitos antes de publicar." data-en="Example service list for this preview; confirmed with Juanitos before going live.">Lista de servicios de ejemplo para esta vista previa; la confirmamos con Juanitos antes de publicar.</p>
+  </div>
+</section>
+
+<section class="split">
+  <div class="wrap sgrid">
+    <div class="bigcard rv">
+      <div class="bignum">4.9</div>
+      <p class="cap" data-es="de 5 estrellas en Google, con 124 reseñas." data-en="out of 5 stars on Google, from 124 reviews.">de 5 estrellas en Google, con 124 reseñas.</p>
+      <div class="row">
+        <div><b>124</b><span data-es="reseñas" data-en="reviews">reseñas</span></div>
+        <div><b data-es="L–S" data-en="Mon–Sat">L–S</b><span data-es="días abiertos" data-en="days open">días abiertos</span></div>
+        <div><b>PR-132</b><span>Peñuelas</span></div>
+      </div>
+    </div>
+    <div class="rv">
+      <div class="eyebrow" data-es="Por qué Juanitos" data-en="Why Juanitos">Por qué Juanitos</div>
+      <h2 class="t" data-es="Un taller del pueblo que se gana a su gente." data-en="A hometown shop that earns its customers.">Un taller del pueblo que se gana a su gente.</h2>
+      <ul class="checks">
+        <li><span class="ck"><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 12.5l4.5 4.5L19 7" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><b data-es="Especialistas en aire acondicionado" data-en="A/C specialists">Especialistas en aire acondicionado</b><span data-es="Es lo que hacemos todos los días." data-en="It's what we do every day.">Es lo que hacemos todos los días.</span></div></li>
+        <li><span class="ck"><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 12.5l4.5 4.5L19 7" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><b data-es="4.9 estrellas con 124 reseñas" data-en="4.9 stars from 124 reviews">4.9 estrellas con 124 reseñas</b><span data-es="Clientes que lo califican en Google." data-en="Customers rating them on Google.">Clientes que lo califican en Google.</span></div></li>
+        <li><span class="ck"><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 12.5l4.5 4.5L19 7" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><b data-es="En la PR-132, Peñuelas" data-en="On PR-132, Peñuelas">En la PR-132, Peñuelas</b><span data-es="Fácil de llegar desde Ponce y el área sur." data-en="Easy to reach from Ponce and the south.">Fácil de llegar desde Ponce y el área sur.</span></div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="como">
+  <div class="wrap">
+    <div class="intro rv">
+      <div><div class="eyebrow" data-es="Cómo funciona" data-en="How it works">Cómo funciona</div>
+      <h2 class="t" data-es="De sudar en el tapón a manejar fresco." data-en="From sweating in traffic to driving cool.">De sudar en el tapón a manejar fresco.</h2></div>
+    </div>
+    <div class="steps">
+      <div class="step rv"><div class="n">01</div><h3 data-es="Llamas" data-en="Call us">Llamas</h3><p data-es="Nos dices qué carro tienes y qué está haciendo el aire." data-en="Tell us your car and what the A/C is doing.">Nos dices qué carro tienes y qué está haciendo el aire.</p></div>
+      <div class="step rv"><div class="n">02</div><h3 data-es="Diagnóstico" data-en="Diagnosis">Diagnóstico</h3><p data-es="Revisamos el sistema y te explicamos qué tiene y cuánto cuesta." data-en="We check the system and explain what's wrong and what it costs.">Revisamos el sistema y te explicamos qué tiene y cuánto cuesta.</p></div>
+      <div class="step rv"><div class="n">03</div><h3 data-es="Aire frío" data-en="Cold air">Aire frío</h3><p data-es="Hacemos la reparación y sales con el aire funcionando." data-en="We make the repair and you drive off with the A/C working.">Hacemos la reparación y sales con el aire funcionando.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="visita" style="padding-top:0">
+  <div class="wrap">
+    <div class="visit rv">
+      <div class="vinfo">
+        <div class="eyebrow" data-es="Visítanos" data-en="Visit us">Visítanos</div>
+        <h2 class="t" style="font-size:44px" data-es="Horario y dirección" data-en="Hours and address">Horario y dirección</h2>
+        <h3 data-es="Dirección" data-en="Address">Dirección</h3>
+        <p>PR-132<br>Peñuelas, PR 00624</p>
+        <h3 data-es="Horario" data-en="Hours">Horario</h3>
+        <table class="hours" aria-label="Horario">
+          <tr data-d="1"><td data-es="Lunes" data-en="Monday">Lunes</td><td>8:00 AM – 5:00 PM</td></tr>
+          <tr data-d="2"><td data-es="Martes" data-en="Tuesday">Martes</td><td>8:00 AM – 5:00 PM</td></tr>
+          <tr data-d="3"><td data-es="Miércoles" data-en="Wednesday">Miércoles</td><td>8:00 AM – 5:00 PM</td></tr>
+          <tr data-d="4"><td data-es="Jueves" data-en="Thursday">Jueves</td><td>8:00 AM – 5:00 PM</td></tr>
+          <tr data-d="5"><td data-es="Viernes" data-en="Friday">Viernes</td><td>8:00 AM – 5:00 PM</td></tr>
+          <tr data-d="6"><td data-es="Sábado" data-en="Saturday">Sábado</td><td data-es="Desde 8:00 AM (llama para confirmar)" data-en="From 8:00 AM (call to confirm)">Desde 8:00 AM (llama para confirmar)</td></tr>
+          <tr data-d="0"><td data-es="Domingo" data-en="Sunday">Domingo</td><td data-es="Cerrado" data-en="Closed">Cerrado</td></tr>
+        </table>
+        <h3 data-es="Teléfono" data-en="Phone">Teléfono</h3>
+        <p><a href="tel:+17872175809" style="font-weight:700;color:var(--green)">(787) 217-5809</a></p>
+      </div>
+      <div class="map">
+        <iframe title="Mapa de Juanitos Auto Cool" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Juanitos%20auto%20cool%2C%20PR-132%2C%20Pe%C3%B1uelas%2C%20PR%2000624&output=embed"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap rv">
+    <h2 data-es="No manejes otro día con calor." data-en="Don't drive another day in the heat.">No manejes otro día con calor.</h2>
+    <p data-es="Llama a Juanitos Auto Cool. Lunes a viernes 8:00–5:00." data-en="Call Juanitos Auto Cool. Mon–Fri 8:00–5:00.">Llama a Juanitos Auto Cool. Lunes a viernes 8:00–5:00.</p>
+    <a class="phone-xl" href="tel:+17872175809">(787) 217-5809</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© Juanitos Auto Cool · PR-132, Peñuelas, PR 00624</span>
+    <span data-es="Vista previa por Main Street Sites" data-en="Preview by Main Street Sites">Vista previa por Main Street Sites</span>
+  </div>
+</footer>
+
+<div class="callbar">
+  <a class="btn btn-sun" href="tel:+17872175809" data-es="Llamar ahora" data-en="Call now">Llamar ahora</a>
+  <a class="btn" style="background:var(--green);color:#fff" href="#cita" data-es="Pedir cita" data-en="Book">Pedir cita</a>
+</div>
+
+<script>
+(function(){
+  var btns=document.querySelectorAll('.lang button');
+  function setLang(l){
+    document.documentElement.lang=l;
+    document.querySelectorAll('[data-'+l+']').forEach(function(el){ el.innerHTML=el.getAttribute('data-'+l); });
+    btns.forEach(function(b){ b.setAttribute('aria-pressed', b.dataset.lang===l ? 'true':'false'); });
+    try{ localStorage.setItem('jac-lang', l); }catch(e){}
+  }
+  btns.forEach(function(b){ b.addEventListener('click', function(){ setLang(b.dataset.lang); }); });
+  try{ var s=localStorage.getItem('jac-lang'); if(s && s!=='es') setLang(s); }catch(e){}
+  var d=new Date().getDay(); var row=document.querySelector('.hours tr[data-d="'+d+'"]'); if(row) row.classList.add('today');
+  var els=document.querySelectorAll('.rv');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } }); },{threshold:.12});
+    els.forEach(function(e){ io.observe(e); });
+  } else { els.forEach(function(e){ e.classList.add('in'); }); }
+})();
+</script>
+</body>
+</html>
